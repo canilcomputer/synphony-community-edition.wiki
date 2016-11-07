@@ -26,7 +26,7 @@ These can be used for various tasks such as assessing letter recognition and pho
 ## Produce word search puzzles with each lesson’s vocabulary. 
 The puzzle generator has many customizable options that give you a lot of control over each puzzle. You can produce multiple puzzles with one click.
 ## Create nonsense words
-SynPhony can produce nonsense words that follow the spelling rules of the language. These can be used to assess reading skills or for extra reading material at early stages or for correcting certain reading problems. You don't have to use them, but you can if you want to.
+SynPhony CE can produce nonsense words that follow the spelling rules of the language. These can be used to assess reading skills or for extra reading material at early stages or for correcting certain reading problems. You don't have to use them, but you can if you want to.
 
 ## Current Limitations
-SynPhony processes your language data as if it has a completely consistent orthography. Some languages, however, have varying degrees of inconsistencies between the symbols they use and the sounds they represent. If such inconsistencies exist in the language you wish to process it will take more time and work to analyze the data until it reflects actual pronunciation and spelling usage. If this applies to you, refer to www.synphony.org.
+SynPhony CE processes your language data as if it has a completely consistent orthography. Some languages, however, have varying degrees of inconsistencies between the symbols they use and the sounds they represent. If such inconsistencies exist in the language you wish to process it will take more time and work to analyze the data until it reflects actual pronunciation and spelling usage. If this applies to you, refer to www.synphony.org.
