@@ -14,7 +14,6 @@ Synphony Community Edition is developed in HTML  and Javascript. Source and appl
 
 Although CanIL is no longer developing this software, questions can be directed to the project lead, who is continuing to develop Synphony, and welcomes feedback. Refer to www.synphony.org.
 
-For more in-depth information about Synphony Community Edition, visit https://call.canil.ca.
 For more information about the continuing development of Synphony and future releases, visit www.synphony.org.
 
 DISCLAIMER:
