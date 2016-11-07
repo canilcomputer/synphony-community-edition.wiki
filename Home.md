@@ -17,5 +17,12 @@ Although CanIL is no longer developing SynPhony CE, questions can be directed to
 
 For more information about the continuing development of SynPhony and future releases, visit www.synphony.org.
 
+
+* For a brief overview of what SynPhony CE can do, refer to [this link.](https://github.com/canilcomputer/synphony-community-edition/wiki/What-can-Synphony-CE-do%3F)
+
+* To familiarize yourself with the capabilities of SynPhony CE using sample data, refer to [this link.](https://github.com/canilcomputer/synphony-community-edition/wiki/Using-the-demonstration-data-with-SynPhony-CE)
+
+* To use SynPhony CE with your own data and orthographic conventions refer to [this link.](https://github.com/canilcomputer/synphony-community-edition/wiki/Setting-up-SynPhony-CE-with-your-own-data)
+
 DISCLAIMER:
 The Canada Institute of Linguistics (CanIL) has and does permanently relinquish and waive all of its rights in the SynPhony Community Edition software and code (the “SynPhony Community Edition Code”) for the purpose of contributing to the public domain, and for the benefit of the public, such that the public can build upon, modify, incorporate in other works, reuse and redistribute the SynPhony Community Edition Code as freely as possible in any form whatsoever and for any purposes, including without limitation commercial purposes.
