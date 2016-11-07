@@ -11,7 +11,8 @@ The vision behind SynPhony CE is to provide both print and computer-based resour
 ## Create word lists
 SynPhony CE creates word lists. But not just any old word lists. Each word in the list is selected based on the range of letters you control. SynPhony CE ensures that each selected word contains only those letters that have been taught already and the letter for the current lesson. This gives the teacher material that is suited to the reading level for each lesson. Each successive word list increases the range of letters one at a time. So the student needs to learn only one new symbol at a time. SynPhony finds the signal (the letter that is being taught) and removes the noise (all of the letters the student doesn't know yet).
 
-> “The chief art of learning, as Locke has observed, is to attempt but little at a time.” — Samuel Johnson, 1751.
+> “The chief art of learning, as Locke has observed, is to attempt but little at a time.” 
+— Samuel Johnson, 1751.
 
 Want to try a different sequence? Easy as … a few clicks. This can save you hours of time trying to find an optimal sequence for teaching the letters. The computer does the hard work of finding the words. This allows you to do the things only humans can do. That's the way it should work. Now it does.
 
@@ -27,5 +28,5 @@ The puzzle generator has many customizable options that give you a lot of contro
 ## Create nonsense words
 SynPhony can produce nonsense words that follow the spelling rules of the language. These can be used to assess reading skills or for extra reading material at early stages or for correcting certain reading problems. You don't have to use them, but you can if you want to.
 
-# Current Limitations
-SynPhony processes your language data as if it has a completely consistent orthography. Some languages, however, have varying degrees of inconsistencies between the symbols they use and the sounds they represent. If such inconsistencies exist in the language you wish to process it will take more time and work to analyze the data until it reflects actual pronunciation and spelling usage. If this applies to you, contact us for more information on what is involved in this process.
+## Current Limitations
+SynPhony processes your language data as if it has a completely consistent orthography. Some languages, however, have varying degrees of inconsistencies between the symbols they use and the sounds they represent. If such inconsistencies exist in the language you wish to process it will take more time and work to analyze the data until it reflects actual pronunciation and spelling usage. If this applies to you, refer to www.synphony.org.
