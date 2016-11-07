@@ -12,7 +12,7 @@ By releasing Synphony Community Edition into the public domain, the hope and des
 
 Synphony Community Edition is developed in HTML  and Javascript. Source and application files can be downloaded as a zip file. The files are  retrievable from the open source repository on GitHub at: https://github.com/canilcomputer/synphony-community-edition.
 
-Although CanIL is no longer developing this software, questions can be directed to the project lead, who is continuing to develop Synphony, and welcomes feedback.
+Although CanIL is no longer developing this software, questions can be directed to the project lead, who is continuing to develop Synphony, and welcomes feedback. Refer to www.synphony.org.
 
 For more in-depth information about Synphony Community Edition, visit https://call.canil.ca.
 For more information about the continuing development of Synphony and future releases, visit www.synphony.org.
