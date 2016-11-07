@@ -1,6 +1,6 @@
 October 16, 2016
 
-Canada Institute of Linguistics is pleased to announce the Public Domain Release of Synphony Community Edition (Synphony CE).
+Canada Institute of Linguistics is pleased to announce the Public Domain Release of SynPhony Community Edition (SynPhony CE).
 
 Synphony Community Edition is public domain software that assists in literacy using intelligent searching of wordlists of any language. Synphony provides a user-friendly interface to help literacy teachers find teachable words to present to learners based on the letters that students already know.
 
