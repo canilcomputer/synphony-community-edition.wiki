@@ -18,7 +18,8 @@ SynPhony Community Edition is developed in HTML and Javascript. Source and appli
 
 * To use SynPhony CE with your own data and orthographic conventions refer to [this link.](https://github.com/canilcomputer/synphony-community-edition/wiki/Setting-up-SynPhony-CE-with-your-own-data)
 
-##Further development at synphony.org
+## Further development at synphony.org
+
 Although CanIL is no longer developing SynPhony CE, more information about other continued development of SynPhony beyond the capabilities of SynPhony CE can be found at [synphony.org](https://synphony.org/).
 
 DISCLAIMER:
